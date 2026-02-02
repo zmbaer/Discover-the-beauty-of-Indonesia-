@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z2ZVKZY47G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Z2ZVKZY47G');
+</script>
+
+    <!-- 💰 مكان كود إعلانات جوجل (Google AdSense) 💰 -->
+    <!-- بعد قبولك في AdSense، الصق الكود هنا -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+
+    <!-- تحسينات SEO لمحركات بحث جوجل -->
+    <meta name="description" content="دليل السياحة الشامل في إندونيسيا. اكتشف أجمل الجزر مثل بالي وجاكرتا، وتعرف على المنح الدراسية في جامعة المحمدية.">
+    <meta name="keywords" content="إندونيسيا, سياحة, بالي, منح دراسية, جامعة المحمدية, سفر, جاكرتا, Wonderful Indonesia">
+    <meta name="author" content="Wonderful Indonesia Team">
+    
+    <!-- تحسينات المشاركة الاجتماعية (Open Graph) -->
+    <meta property="og:title" content="السياحة في إندونيسيا 🇮🇩 - Wonderful Indonesia">
+    <meta property="og:description" content="دليل السياحة الشامل في إندونيسيا. اكتشف أجمل الجزر مثل بالي وجاكرتا، وتعرف على المنح الدراسية.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1200">
+    <meta property="og:type" content="website">
+    
+    <!-- تحسينات تويتر (Twitter Cards) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="السياحة في إندونيسيا 🇮🇩">
+    <meta name="twitter:description" content="اكتشف سحر إندونيسيا، من بالي إلى جاكرتا. دليل سياحي شامل وفرص منح دراسية.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1200">
+    
+    <!-- الرابط الأساسي (Canonical) لمنع التكرار -->
+    <link rel="canonical" href="https://mozmbaer-bit.github.io/indonesia-tourism/index.html">
+
+    <!-- البيانات المنظمة (Schema.org) لتعريف الموقع لجوجل -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Wonderful Indonesia",
+      "url": "https://mozmbaer-bit.github.io/indonesia-tourism/",
+      "description": "دليل السياحة الشامل في إندونيسيا والمنح الدراسية."
+    }
+    </script>
+
+    <title>السياحة في إندونيسيا 🇮🇩</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#007bff">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="config.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body> 
+    <!-- شاشة التحميل (Loading Spinner) -->
+    <div id="loader-wrapper">
+        <img src="logo.png" alt="Logo" class="loader-logo">
+        <div class="page-progress-container">
+            <div id="pageProgressBar" class="page-progress-bar"></div>
+        </div>
+        <div id="loadingText" class="loading-text">0%</div>
+    </div>
+
+    <!-- شريط التنقل العلوي (Navbar) -->
+    <nav class="main-navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <img src="logo.png" alt="Logo">
+                <span>Wonderful Indonesia</span>
+            </a>
+            <div class="nav-links">
+                <a href="#" class="active">الرئيسية</a>
+                <a href="muhammadiyah.html">المنح الدراسية</a>
+                <a href="about.html">من نحن</a>
+                <select id="langSelect" class="lang-select">
+                    <option value="ar" selected>العربية 🇸🇦</option>
+                    <option value="en">English 🇺🇸</option>
+                    <option value="id">Bahasa 🇮🇩</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- شريط الأخبار المتحرك -->
+        <div class="news-ticker">
+            <div class="ticker-label">عاجل 📢</div>
+            <div class="ticker-track">
+                <div class="ticker-content">
+                    <span>جاري تحميل الأخبار... ⏳</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- رأس الصفحة (Header) -->
+        <header class="site-header">
+            <a href="index.html" style="display: inline-block; cursor: pointer;">
+                <img src="logo.png" alt="شعار الموقع" class="site-logo" title="العودة للرئيسية">
+            </a>
+            <h1 id="headerTitle">...</h1>
+            <p id="headerSubtitle">...</p>
+        </header>
+
+        <div class="controls">
+            <input type="text" id="captionInput" placeholder="أدخل وصف الصورة...">
+            <select id="qualitySelect" title="جودة الصورة">
+                <option value="0.9">جودة عالية 🌟</option>
+                <option value="0.7" selected>جودة متوسطة 👌</option>
+                <option value="0.5">جودة منخفضة 📉</option>
+            </select>
+            <button id="addBtn">إضافة وجهة سياحية 🏝️</button>
+            <button id="uploadBtn" class="upload-btn">شارك تجربتك 📸</button>
+            <button id="clearBtn" class="delete-all-btn" title="حذف جميع الصور">🗑️</button>
+            <button id="exportBtn" class="export-btn" title="تصدير كملف ZIP">📦</button>
+            <button id="lockBtn" class="lock-btn" title="الوضع الخاص">🔒</button>
+            <button id="darkModeBtn" class="dark-mode-btn" title="الوضع الليلي">🌙</button>
+            <button id="notifyBtn" class="notify-btn" title="تفعيل الإشعارات">🔔</button>
+            <button id="infoBtn" class="info-btn" title="معلومات السفر">🛂</button>
+            <button id="shareAppBtn" class="share-app-btn" title="مشاركة رابط الموقع">🔗</button>
+            <a href="https://www.buymeacoffee.com" target="_blank" rel="noopener noreferrer" id="supportBtn" class="support-btn" title="ادعمني بقهوة">☕</a>
+        </div>
+        <input type="file" id="fileInput" accept="image/*" style="display: none;">
+        <div id="progressContainer" class="progress-container" style="display: none;">
+            <div id="progressBar" class="progress-bar"></div>
+        </div>
+        
+        <h2 class="section-title">📸 معرض السياحة</h2>
+        <ul class="gallery">
+            <!-- الصور الثابتة نضعها داخل القائمة لتأخذ نفس التنسيق -->
+            <li>
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=500" alt="Bali" loading="lazy">
+                <div class="caption">جزيرة بالي الساحرة 🌴</div>
+            </li>
+            <li>
+                <img src="https://images.unsplash.com/photo-1596402184320-417e7178b2cd?w=500" alt="Borobudur" loading="lazy">
+                <div class="caption">معبد بوروبودور التاريخي 🏛️</div>
+            </li>
+            <li>
+                <img src="https://images.unsplash.com/photo-1516690561799-46d8f74f9dab?w=500" alt="Raja Ampat" loading="lazy">
+                <div class="caption">جزر راجا أمبات الخلابة 🌊</div>
+            </li>
+        </ul>
+
+        <hr class="section-divider">
+
+        <!-- قسم الأخبار المميزة (تصميم الجريدة) -->
+        <h2 class="section-title">📰 آخر الأخبار</h2>
+        <div class="news-banner">
+            <div class="news-image">
+                <img id="newsBannerImage" src="" alt="News" loading="lazy">
+                <span id="newsBannerTag" class="news-tag">...</span>
+            </div>
+            <div class="news-content">
+                <h2 id="newsBannerTitle">...</h2>
+                <p id="newsBannerSummary" class="news-summary">...</p>
+                <button class="news-btn" onclick="alert('تفاصيل الخبر قريباً...')">اقرأ المزيد ⬅️</button>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- قسم التعليم (المنح) -->
+        <h2 class="section-title">🎓 التعليم والمنح الدراسية</h2>
+        <div class="education-section">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800" alt="University" class="edu-img" loading="lazy">
+            <h3>منح جامعة المحمدية الممولة بالكامل</h3>
+            <p>فرصة لا تعوض للدراسة في أفضل الجامعات الإندونيسية مع تغطية شاملة للمصاريف.</p>
+            
+            <!-- فيديو تعريفي -->
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/hFz8T20Q5aI?autoplay=1&mute=1" title="University Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+
+            <a href="muhammadiyah.html" class="edu-btn">تفاصيل المنحة والتقديم 📝</a>
+        </div>
+
+        <!-- قسم شركاء النجاح (الجامعات) -->
+        <div class="logos-section" style="margin-top: 30px; padding: 20px;">
+            <h3 style="color: #555; margin-bottom: 20px;">جامعاتنا الشريكة 🤝</h3>
+            <div class="logos-slider">
+                <div class="logos-track">
+                    <div class="logo-card">
+                        <a href="#universitiesMap" class="fly-to-map" data-lat="-0.8776" data-lng="131.2563">
+                            <img src="uni_logo1.png" alt="جامعة سورونج" class="uni-logo" loading="lazy">
+                        </a>
+                        <h3>جامعة سورونج</h3>
+                    </div>
+                    <div class="logo-card">
+                        <a href="#universitiesMap" class="fly-to-map" data-lat="-7.9213" data-lng="112.5993">
+                            <img src="uni_logo2.svg" alt="جامعة مالانج" class="uni-logo" loading="lazy">
+                        </a>
+                        <h3>جامعة مالانج</h3>
+                    </div>
+                    <!-- الجامعة الجديدة -->
+                    <div class="logo-card">
+                        <a href="#universitiesMap" class="fly-to-map" data-lat="-7.8014" data-lng="110.3049">
+                            <img src="uni_logo3.png" alt="جامعة يوجياكارتا" class="uni-logo" loading="lazy">
+                        </a>
+                        <h3>جامعة يوجياكارتا</h3>
+                    </div>
+                    <!-- تكرار للحركة -->
+                    <div class="logo-card">
+                        <a href="#universitiesMap" class="fly-to-map" data-lat="-0.8776" data-lng="131.2563">
+                            <img src="uni_logo1.png" alt="جامعة سورونج" class="uni-logo" loading="lazy">
+                        </a>
+                        <h3>جامعة سورونج</h3>
+                    </div>
+                    <div class="logo-card">
+                        <a href="#universitiesMap" class="fly-to-map" data-lat="-7.9213" data-lng="112.5993">
+                            <img src="uni_logo2.svg" alt="جامعة مالانج" class="uni-logo" loading="lazy">
+                        </a>
+                        <h3>جامعة مالانج</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- قسم خريطة الجامعات -->
+        <div class="logos-section" style="margin-top: 30px;">
+            <h3 style="color: #555; margin-bottom: 20px;">مواقع الجامعات على الخريطة 📍</h3>
+            <div id="universitiesMap" style="height: 400px; width: 100%; border-radius: 15px; z-index: 1;"></div>
+        </div>
+        
+        <div class="footer">
+            <p>🌴 دليل السياحة في إندونيسيا | © 2026</p>
+            <p><a href="about.html" id="aboutLink">من نحن</a> | <a href="privacy.html" id="privacyLink">سياسة الخصوصية</a></p>
+            <p id="visitCountDisplay" style="font-size: 12px; color: #888; margin-top: 5px;">👀 عدد زياراتك: 0</p>
+            <p id="lastUpdateDisplay" style="font-size: 11px; color: #aaa; margin-top: 2px;"></p>
+
+            <!-- قسم النشرة البريدية -->
+            <div class="newsletter-form">
+                <h4>📬 اشترك في نشرتنا البريدية</h4>
+                <p>احصل على آخر أخبار السياحة والمنح مباشرة في بريدك.</p>
+                <form>
+                    <input type="email" class="newsletter-input" placeholder="أدخل بريدك الإلكتروني" required>
+                    <button type="submit" class="newsletter-btn">اشتراك</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة عرض الصور (Lightbox) -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <button id="slideshowBtn" class="slideshow-btn" title="عرض الشرائح">▶</button>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+    </div>
+
+    <!-- مؤثر صوتي للنقر -->
+    <audio id="clickSound" src="https://assets.mixkit.co/sfx/preview/mixkit-positive-notification-951.mp3"></audio>
+
+    <!-- نافذة القص (Crop Modal) -->
+    <div id="cropModal" class="crop-modal">
+        <div class="crop-content">
+            <div class="img-container">
+                <img id="imageToCrop" src="" alt="صورة للقص">
+            </div>
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="none">عادي</button>
+                <button class="filter-btn" data-filter="grayscale(100%)">أبيض وأسود</button>
+                <button class="filter-btn" data-filter="sepia(100%)">بني قديم</button>
+                <button class="filter-btn" data-filter="invert(100%)">عكس</button>
+                <button class="filter-btn" data-filter="contrast(150%)">تباين عالي</button>
+            </div>
+            <div class="crop-controls">
+                <button id="confirmCropBtn" class="crop-confirm-btn">قص ورفع ✂️</button>
+                <button id="cancelCropBtn" class="crop-cancel-btn">إلغاء ❌</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة معلومات السفر (Info Modal) -->
+    <div id="infoModal" class="info-modal">
+        <div class="info-content">
+            <span class="close-info">&times;</span>
+            <h2>دليل المسافر إلى إندونيسيا 🇮🇩</h2>
+            
+            <div class="info-section">
+                <h3>🛂 التأشيرة (Visa)</h3>
+                <p>يمكن لمعظم الزوار الحصول على <strong>تأشيرة عند الوصول (VoA)</strong> في المطارات الرئيسية.</p>
+                <ul>
+                    <li><strong>التكلفة:</strong> حوالي 35 دولار أمريكي (500,000 روبية).</li>
+                    <li><strong>المدة:</strong> 30 يوماً قابلة للتمديد مرة واحدة.</li>
+                </ul>
+            </div>
+
+            <div class="info-section">
+                <h3>💰 العملة (Currency)</h3>
+                <p>العملة الرسمية هي <strong>الروبية الإندونيسية (IDR)</strong>.</p>
+                <p>💡 1 دولار أمريكي ≈ 15,500 - 16,000 روبية.</p>
+                <p>يفضل حمل "الكاش" للمتاجر الصغيرة، بينما تقبل البطاقات في الأماكن الكبرى.</p>
+                
+                <!-- محول العملات -->
+                <div class="currency-converter">
+                    <div class="input-group">
+                        <label>دولار أمريكي ($)</label>
+                        <input type="number" id="usdInput" placeholder="0">
+                    </div>
+                    <span class="exchange-icon">⇄</span>
+                    <div class="input-group">
+                        <label>روبية (IDR)</label>
+                        <input type="text" id="idrInput" placeholder="0" readonly style="background: #eee; cursor: default;">
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h3>🌤️ أفضل وقت للزيارة (Weather)</h3>
+                <p>إندونيسيا بلد استوائي، وأفضل وقت للزيارة هو خلال <strong>الموسم الجاف</strong>.</p>
+                <ul>
+                    <li><strong>مايو - سبتمبر:</strong> طقس مشمس ومثالي للشواطئ والمشي لمسافات طويلة.</li>
+                    <li><strong>أكتوبر - أبريل:</strong> موسم الأمطار، لكن الطبيعة تكون أكثر خضرة والأسعار أقل.</li>
+                </ul>
+            </div>
+
+            <div class="info-section">
+                <h3>🎓 المنح الدراسية (Scholarships)</h3>
+                <p>تعتبر إندونيسيا وجهة تعليمية مميزة، وتقدم جامعاتها منحاً تنافسية:</p>
+                <ul>
+                    <li><strong>جامعة المحمدية (Universitas Muhammadiyah):</strong> مؤسسة تعليمية رائدة تمتلك فروعاً في مختلف المدن (مثل مالانج، سوراكارتا، يوجياكارتا) وتقدم منحاً كاملة وجزئية للطلاب الدوليين.</li>
+                    <li><strong>منحة KNB الحكومية:</strong> تغطي الرسوم الدراسية وتكاليف المعيشة للطلاب من الدول النامية.</li>
+                </ul>
+                <a href="muhammadiyah.html" style="display: inline-block; margin-top: 10px; color: #007bff; font-weight: bold;">عرض تفاصيل الجامعة والمنح ⬅️</a>
+            </div>
+
+            <div class="info-section">
+                <h3>🗣️ عبارات شائعة (Bahasa)</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li>
+                        <button class="speak-btn" data-text="Halo. Apa kabar?">🔊</button>
+                        👋 <strong>Halo / Apa kabar?</strong> - مرحباً / كيف حالك؟
+                    </li>
+                    <li>
+                        <button class="speak-btn" data-text="Terima kasih">🔊</button>
+                        🙏 <strong>Terima kasih</strong> - شكراً لك
+                    </li>
+                    <li>
+                        <button class="speak-btn" data-text="Sama-sama">🔊</button>
+                        🤝 <strong>Sama-sama</strong> - عفواً
+                    </li>
+                    <li>
+                        <button class="speak-btn" data-text="Selamat pagi">🔊</button>
+                        ☀️ <strong>Selamat pagi</strong> - صباح الخير
+                    </li>
+                    <li>
+                        <button class="speak-btn" data-text="Berapa harganya?">🔊</button>
+                        🏷️ <strong>Berapa harganya?</strong> - كم سعر هذا؟
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- زر العودة للأعلى -->
+    <button id="backToTop" class="back-to-top" title="العودة للأعلى">⬆️</button>
+
+    <!-- زر واتساب العائم -->
+    <a href="https://wa.me/6285845560600" class="whatsapp-float" target="_blank" rel="noopener noreferrer" id="whatsappFloat" title="تواصل معنا عبر واتساب">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.017-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.288.173-1.414z"/></svg>
+    </a>
+</body>
+</html>

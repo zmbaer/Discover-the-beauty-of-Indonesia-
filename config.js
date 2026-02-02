@@ -1,0 +1,34 @@
+window.siteConfig = {
+    general: {
+        title: "اكتشف جمال إندونيسيا 🇮🇩",
+        subtitle: "بوابتك الأولى لاستكشاف سحر الطبيعة، الثقافة، والمغامرة في جوهرة الشرق",
+        lastUpdated: "02/02/2026"
+    },
+    newsTicker: [
+        "🎉 عاجل: خصومات 50% على فنادق بالي لهذا الموسم!",
+        "🎓 تعليم: جامعة المحمدية تفتح باب المنح للطلاب العرب.",
+        "✈️ سياحة: إعفاء من التأشيرة لـ 20 دولة جديدة.",
+        "📸 مسابقة: شارك أفضل صورة سياحية: الجائزة تذكرة سفر مجانية!",
+        "🌧️ طقس: أجواء مشمسة ورائعة في جزر جيلي هذا الأسبوع."
+    ],
+    featuredNews: {
+        image: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800",
+        tag: "سياحة ✈️",
+        title: "جاكرتا تستعد لاستقبال مليون سائح هذا الصيف 🏙️",
+        summary: "أعلنت وزارة السياحة الإندونيسية عن تسهيلات جديدة في التأشيرات وخصومات على تذاكر الطيران لزيادة عدد الزوار للعاصمة جاكرتا وجزيرة بالي."
+    },
+    randomImages: [
+        { url: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=500', caption: 'جاكرتا: قلب إندونيسيا النابض 🏙️' },
+        { url: 'https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=500', caption: 'شلالات سيكومبول الساحرة في بالي 💦' },
+        { url: 'https://images.unsplash.com/photo-1539375665275-f9de415ef9ac?w=500', caption: 'شروق الشمس في جبل برومو 🌋' },
+        { url: 'https://images.unsplash.com/photo-1573790387438-4da905039392?w=500', caption: 'حديقة كومودو الوطنية: أرض التنانين 🐉' },
+        { url: 'https://images.unsplash.com/photo-1501179691627-28f8c3bc4846?w=500', caption: 'مصاطب الأرز الخضراء في أوبود 🌾' },
+        { url: 'https://images.unsplash.com/photo-1598887142487-3c834d01d85c?w=500', caption: 'شاطئ كيلينكينج: جوهرة نوسا بينيدا 🏖️' },
+        { url: 'https://images.unsplash.com/photo-1584245727354-365229a0716c?w=500', caption: 'معبد أولون دانو براتان العائم ⛩️' },
+        { url: 'https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=500', caption: 'الهدوء في جزر جيلي 🐢' },
+        { url: 'https://images.unsplash.com/photo-1505993597083-3bd19fb75e57?w=500', caption: 'بحيرة توبا: أكبر بحيرة بركانية 🚤' },
+        { url: 'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=500', caption: 'مغامرة في جبل رينجاني ⛺' },
+        { url: 'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=500', caption: 'شاطئ بينجين: جنة راكبي الأمواج 🏄‍♂️' },
+        { url: 'https://images.unsplash.com/photo-1590606623385-631966496048?w=500', caption: 'الغوص في بوناكين: عالم تحت الماء 🐠' }
+    ]
+};
